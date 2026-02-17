@@ -1,0 +1,6 @@
+handle =input("enter the username: ").strip()
+
+if len (handle)%2==0:
+    print('chat with her!')
+else:
+    print('Ignore him!')
